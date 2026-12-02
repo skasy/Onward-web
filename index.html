@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agrupación Mancos · Onward en español</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav aria-label="Principal">
+  <a class="brand" href="#inicio">Agrupación Mancos</a>
+  <a href="#empezar">Empezar</a><a href="#armas">Armas</a><a href="#jugadores">Jugadores</a><a href="#competir">Competir</a><a href="#glosario">Glosario</a>
+</nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+  <h1>Agrupación Mancos</h1>
+  <p class="sub">Onward en español</p>
+  <h2 class="lema">Aprende desde cero</h2>
+  <p>Una guía en español para tus primeras partidas: controles, armas, trabajo en equipo y cómo dar el salto a las competiciones.</p>
+  <div class="reload" aria-live="polite">
+    <h2>Recarga manual en 5 pasos</h2>
+    <p class="s">En Onward no hay botón de recargar: lo haces con las manos. Pulsa cada paso.</p>
+    <div class="steps" id="steps"></div>
+    <p id="stepText"></p>
+  </div>
+</div></header>
+
+<section id="empezar"><div class="wrap">
+  <h2>Antes de tu primera partida</h2>
+  <p class="lead">Lo mínimo para entrar sin sentirte perdido.</p>
+  <div class="grid">
+    <div class="card"><h3>Equipo y ajustes</h3><p>Gafas compatibles, espacio de juego, tipo de locomoción y comodidad. Aquí irá la guía de configuración.</p></div>
+    <div class="card"><h3>Controles</h3><p>Cómo apuntar, empuñar con dos manos, cambiar de arma y usar el equipo. Con esquemas por mando.</p></div>
+    <div class="card"><h3>Comunicación</h3><p>Por qué hablar poco y claro gana partidas: informar de enemigos, posición y estado del equipo.</p></div>
+    <div class="card"><h3>Primeros errores comunes</h3><p>Correr sin cobertura, no revisar esquinas, recargar a la vista. Cómo evitarlos.</p></div>
+  </div>
+</div></section>
+
+<section id="armas"><div class="wrap">
+  <h2>Armamento por tipo</h2>
+  <p class="lead">Filtra por distancia de combate para ver qué categoría encaja con cada situación.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filtrar por distancia"></div>
+  <div class="grid" id="weapons"></div>
+  <p class="note">Las fichas son de ejemplo. Los nombres de armas, estadísticas y accesorios se añadirán con datos revisados de la versión actual del juego.</p>
+</div></section>
+
+<section id="jugadores"><div class="wrap">
+  <h2>La agrupación</h2>
+  <p class="lead">Quienes juegan hoy y quienes dejaron huella.</p>
+  <h3 class="group">Plantilla actual</h3>
+  <div class="grid" id="actuales"></div>
+  <h3 class="group">Viejas glorias</h3>
+  <div class="grid" id="veteranos"></div>
+</div></section>
+
+<section id="competir"><div class="wrap">
+  <h2>Del público a la competición</h2>
+  <p class="lead">El camino habitual para quien quiere jugar en equipo de forma organizada.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Nivel 1</span><h3>Partidas públicas</h3><p>Aprende mapas, ritmo y roles sin presión.</p></div>
+    <div class="card"><span class="tag">Nivel 2</span><h3>Comunidad y equipos</h3><p>Encuentra jugadores en Discord y juega con un grupo fijo.</p></div>
+    <div class="card"><span class="tag">Nivel 3</span><h3>Torneos y ligas</h3><p>Formatos, reglas, calendario e inscripción. Incluirá torneos de la comunidad española.</p></div>
+  </div>
+</div></section>
+
+<section id="glosario"><div class="wrap">
+  <h2>Glosario</h2>
+  <p class="lead">Las palabras que oirás en el chat de voz.</p>
+  <dl>
+    <dt>Callout</dt><dd>Nombre que se da a cada zona del mapa para comunicar posiciones.</dd>
+    <dt>Peek</dt><dd>Asomarse brevemente por una esquina para mirar sin exponerse.</dd>
+    <dt>Stack</dt><dd>Juntar a varios jugadores en la misma zona o ruta.</dd>
+    <dt>Flanqueo</dt><dd>Atacar al enemigo desde un lado o por la espalda.</dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">Prototipo de trabajo. Contenido y diseño sujetos a revisión.</div></footer>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

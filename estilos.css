@@ -1,0 +1,48 @@
+:root{--bg:#e9edef;--surface:#f7f9fa;--ink:#14222e;--muted:#4a5a66;--line:#c3ccd2;--olive:#4f6130;--amber:#c98a0b;--on-olive:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a22;--surface:#17252f;--ink:#e6ecef;--muted:#9fb0ba;--line:#2b3c47;--olive:#9bb36a;--amber:#e3a928;--on-olive:#0f1a22;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a22;--surface:#17252f;--ink:#e6ecef;--muted:#9fb0ba;--line:#2b3c47;--olive:#9bb36a;--amber:#e3a928;--on-olive:#0f1a22;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:14px 20px;max-width:960px;margin:0 auto;align-items:center}
+nav a{text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:600;color:var(--muted)}
+nav a:hover{background:var(--surface);color:var(--ink)}
+nav .brand{font-family:"Barlow Condensed",sans-serif;font-size:22px;color:var(--ink);margin-right:auto;padding-left:0}
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(46px,9vw,96px);max-width:11ch;letter-spacing:-.01em}
+.hero p{max-width:52ch;color:var(--muted);font-size:19px;margin:20px 0 0}
+.reload{margin-top:36px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.reload h2{font-size:26px;margin-bottom:4px}
+.reload p.s{margin:0 0 14px;font-size:16px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.steps button{flex:1 1 90px;font:600 15px Barlow,sans-serif;padding:10px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.steps button[aria-pressed="true"]{background:var(--olive);color:var(--on-olive);border-color:var(--olive)}
+#stepText{min-height:3.4em;margin:0;font-size:18px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(34px,5vw,48px);margin-bottom:8px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
+.card h3{font-size:24px;margin-bottom:4px}
+.card p{margin:6px 0 0;font-size:16px;color:var(--muted)}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--olive);margin-bottom:2px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{font:600 15px Barlow,sans-serif;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+dl{margin:0;display:grid;gap:10px}
+dt{font-weight:600}
+dd{margin:0;color:var(--muted)}
+.note{border-left:4px solid var(--amber);padding:8px 14px;background:var(--surface);color:var(--muted);font-size:15px;margin-top:22px;border-radius:0 6px 6px 0}
+footer{padding:30px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero .sub{font:600 clamp(22px,3.6vw,30px) "Barlow Condensed",sans-serif;color:var(--olive);margin:10px 0 0;max-width:none}
+.lema{font-size:clamp(30px,5vw,42px);margin-top:30px}
+h3.group{font-size:28px;margin:28px 0 12px}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--olive);color:var(--on-olive);display:flex;align-items:center;justify-content:center;font:700 30px "Barlow Condensed",sans-serif;margin-bottom:10px}
+.jugador .periodo{font-size:14px;margin:0}
